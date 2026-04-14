@@ -1,16 +1,29 @@
 ## Hi there 👋
+Welcome to my GitHub! I'm a tech enthusiast with a knack for Data, Cloud, and AI.
 
-<!--
-**vinitpethe/vinitpethe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Here's a bit about my journey
 
-Here are some ideas to get you started:
+EDUCATION
+- MSc in Data Analytics at Dublin Business School in Dublin, Ireland
+- BE Mech Engineering from Savitribai Phule Pune University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+EXPERIENCE
+- Former Cloud Administrator at AllOps Technologies Private limited
+- Former Big Data Intern at CLoudAge Global Services
+
+CERTIFICATION
+- Oracle Cloud Infrastructure 2025 MultiCloud Architech Professional
+- Oracle Data Platform 2025 Certified Foundation Associate
+
+INTERESTS 
+- Data Analyst
+- Data Engineer
+- Cloud Admin 
+
+PROJECTS
+⬇️ Check out my projects below ⬇️
+
+📫 How to reach me
+- LinkedIn Profile: www.linkedin.com/in/vinit-pethe-bbb156184
+- Email: vinitpethe.3696@gmail.com
+
