@@ -1,5 +1,5 @@
 ## Hi there 👋
-Welcome to my GitHub! I'm a tech enthusiast with a knack for Data, Cloud, and AI.
+Welcome to my GitHub! I'm a tech enthusiast with a knack for Data, Cloud, and ML.
 
 🚀 Here's a bit about my journey
 
